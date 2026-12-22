@@ -1,0 +1,709 @@
+/* ==========================================================================
+   Адаптивные стили (css/adaptive-style.css)
+   Брейкпоинты: 1024px (планшеты/ноутбуки), 768px (планшеты/бургер), 576px (смартфоны)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Планшеты в альбомной ориентации и небольшие ноутбуки (до 1024px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 1024px) {
+    .header__btn {
+        display: none;
+    }
+
+    .services__grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+    }
+
+    .service-card {
+        align-items: center;
+        text-align: center;
+    }
+
+    .service-card__footer {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .calculator__wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .calculator__summary {
+        position: static;
+    }
+
+    .hero__content {
+        max-width: 490px;
+        margin: 0 auto;
+        padding: 32px 28px;
+        text-align: center;
+    }
+
+    .hero__title {
+        font-size: 32px;
+    }
+
+    .hero__actions {
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .hero__btn {
+        padding: 14px 20px;
+    }
+
+    .about__card {
+        max-width: 490px;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .about__stats {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding-top: 22px;
+    }
+
+
+    .calc-group__label {
+        text-align: center;
+    }
+
+    .transport-option__card {
+        align-items: center;
+        text-align: center;
+    }
+
+    .summary-card__title {
+        text-align: center;
+    }
+
+    .footer .container {
+        display: grid;
+        grid-template-columns: auto 1fr auto;
+        align-items: center;
+        gap: 24px 20px;
+    }
+
+    .footer__top,
+    .footer__brand,
+    .footer__contacts,
+    .footer__bottom {
+        display: contents;
+    }
+
+    .footer__logo {
+        grid-column: 1;
+        grid-row: 1;
+        justify-self: start;
+        margin-bottom: 0;
+    }
+
+    .footer__tagline {
+        grid-column: 2 / 4;
+        grid-row: 1;
+        text-align: right;
+    }
+
+    .footer__phone {
+        grid-column: 1;
+        grid-row: 2;
+        justify-self: start;
+        margin-bottom: 0;
+        font-size: 20px;
+        white-space: nowrap;
+    }
+
+    .footer__schedule {
+        display: none;
+    }
+
+    .footer__to-top {
+        grid-column: 2;
+        grid-row: 2;
+        justify-self: center;
+        padding: 0 12px;
+        border-top: none;
+        width: auto;
+        white-space: nowrap;
+    }
+
+    .footer__copyright {
+        grid-column: 3;
+        grid-row: 2;
+        text-align: right;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   2. Планшеты и мобильные устройства — единое выравнивание по центру (до 768px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 768px) {
+    section[id] {
+        scroll-margin-top: 72px;
+    }
+
+    .section-header {
+        margin-bottom: 36px;
+    }
+
+    .section-title {
+        font-size: 30px;
+    }
+
+    .section-subtitle {
+        font-size: 16px;
+    }
+
+    /* Хедер и выезжающее бургер-меню по центру */
+    .header__container {
+        height: 72px;
+        gap: 12px;
+    }
+
+    .header__nav {
+        position: fixed;
+        top: 72px;
+        left: 0;
+        right: 0;
+        background-color: var(--bg-dark);
+        padding: 18px 20px;
+        border-top: 1px solid rgba(255, 255, 255, 0.12);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+        box-shadow: 0 18px 36px rgba(34, 26, 24, 0.35);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-12px);
+        transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
+        z-index: 99;
+    }
+
+    .header__nav.is-open {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+
+    .nav__list {
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 36px;
+    }
+
+    .nav__link {
+        display: inline-block;
+        width: auto;
+        font-size: 16px;
+        padding: 4px 0;
+        text-align: center;
+    }
+
+    .header__contacts {
+        margin-left: auto;
+    }
+
+    .header__phone {
+        font-size: 15px;
+    }
+
+    .burger {
+        display: flex;
+    }
+
+    .burger.is-active .burger__line:nth-child(1) {
+        transform: translateY(7.5px) rotate(45deg);
+    }
+
+    .burger.is-active .burger__line:nth-child(2) {
+        opacity: 0;
+    }
+
+    .burger.is-active .burger__line:nth-child(3) {
+        transform: translateY(-7.5px) rotate(-45deg);
+    }
+
+    /* Hero по центру */
+    .hero {
+        min-height: 540px;
+        padding: 48px 0 64px;
+    }
+
+    .hero__content {
+        margin: 0 auto;
+        padding: 32px 26px;
+        text-align: center;
+    }
+
+    .hero__title {
+        font-size: 32px;
+    }
+
+    .hero__subtitle {
+        font-size: 16px;
+        margin-bottom: 24px;
+    }
+
+    .hero__actions {
+        justify-content: center;
+    }
+
+    /* О компании по центру */
+    .about {
+        padding: 64px 0;
+        background-attachment: scroll;
+    }
+
+    .about__card {
+        margin: 0 auto;
+        padding: 32px 26px;
+        text-align: center;
+    }
+
+    .about__stats {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding-top: 22px;
+    }
+
+    .about__stat-value {
+        font-size: 28px;
+    }
+
+    /* Услуги по центру */
+    .services,
+    .calculator,
+    .order {
+        padding: 64px 0;
+    }
+
+    .services__grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .service-card {
+        align-items: center;
+        text-align: center;
+    }
+
+    .service-card__footer {
+        width: 100%;
+        justify-content: center;
+        gap: 80px;
+    }
+
+    /* Калькулятор по центру */
+    .calculator__controls,
+    .calculator__summary {
+        padding: 28px 24px;
+    }
+
+    .calc-group__label {
+        text-align: center;
+    }
+
+    .calc-group__header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 8px;
+    }
+
+    .transport-option__card {
+        align-items: center;
+        text-align: center;
+    }
+
+    .calc-group--row {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .loaders-control {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .summary-card__title {
+        text-align: center;
+    }
+
+    .summary-card__total {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 6px;
+    }
+
+    .summary-card__btn {
+        text-align: center;
+    }
+
+    /* Форма заказа и корзина по центру */
+    .order-form {
+        padding: 28px 22px;
+    }
+
+    .order-cart__header,
+    .order-cart__footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 8px;
+    }
+
+    .summary-card__list,
+    .order-cart__list {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px 24px;
+    }
+
+    .order-cart__item,
+    .summary-card__item {
+        flex: 0 1 180px;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 4px;
+    }
+
+    .order-cart__item strong,
+    .summary-card__item strong {
+        text-align: center;
+    }
+
+    .order-form__fields {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .form-field__label {
+        text-align: center;
+    }
+
+    /* Футер на планшете: 2 строки + кнопка Наверх по центру */
+    .footer {
+        padding: 44px 0 28px;
+    }
+
+    .footer .container {
+        display: grid;
+        grid-template-columns: auto 1fr auto;
+        align-items: center;
+        gap: 24px 20px;
+    }
+
+    .footer__top,
+    .footer__brand,
+    .footer__contacts,
+    .footer__bottom {
+        display: contents;
+    }
+
+    /* 1-я строка: логотип слева, описание на 2 и 3 колонку справа */
+    .footer__logo {
+        grid-column: 1;
+        grid-row: 1;
+        justify-self: start;
+        margin-bottom: 0;
+    }
+
+    .footer__tagline {
+        grid-column: 2 / 4;
+        grid-row: 1;
+        text-align: right;
+    }
+
+    .footer__phone {
+        grid-column: 1;
+        grid-row: 2;
+        justify-self: start;
+        margin-bottom: 0;
+        font-size: 20px;
+        white-space: nowrap;
+    }
+
+    .footer__schedule {
+        display: none;
+    }
+
+    .footer__copyright {
+        grid-column: 3;
+        grid-row: 2;
+        text-align: right;
+    }
+
+    .footer__to-top {
+        grid-column: 2;
+        grid-row: 2;
+        justify-self: center;
+        padding: 0 12px;
+        border-top: none;
+        width: auto;
+        white-space: nowrap;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   3. Смартфоны (до 576px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 576px) {
+    .container {
+        padding: 0 16px;
+    }
+
+    .logo {
+        font-size: 20px;
+        gap: 10px;
+    }
+
+    .header__logo .logo__icon {
+        display: none;
+    }
+
+    .header__phone {
+        font-size: 13px;
+    }
+
+    /* Hero по центру */
+    .hero__content {
+        padding: 26px 20px;
+        text-align: center;
+    }
+
+    .hero__title {
+        font-size: 26px;
+    }
+
+    .hero__actions {
+        flex-direction: column;
+    }
+
+    .hero__btn {
+        width: 100%;
+    }
+
+    .section-title {
+        font-size: 25px;
+    }
+
+    /* О компании по центру */
+    .about__card {
+        padding: 28px 20px;
+        text-align: center;
+    }
+
+    /* Карточки услуг по центру */
+    .service-card {
+        align-items: center;
+        text-align: center;
+        padding: 26px 20px;
+    }
+
+    .service-card__footer {
+        width: 100%;
+    }
+
+    .service-card__footer {
+        width: 100%;
+        justify-content: space-between;
+        gap: 16px;
+    }
+
+    .service-card__price,
+    .service-card__link {
+        font-size: 15px;
+        white-space: nowrap;
+    }
+
+    .calc-group__label {
+        text-align: center;
+    }
+
+    .calc-group__header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 8px;
+    }
+
+    .transport-grid,
+    .time-switch {
+        grid-template-columns: 1fr;
+    }
+
+    .time-switch__btn {
+        padding: 14px 10px;
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+    .transport-option__card {
+        align-items: center;
+        text-align: center;
+    }
+
+    .loaders-control {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .summary-card__title {
+        text-align: center;
+    }
+
+    .summary-card__total {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 6px;
+    }
+
+    .summary-card__total-price {
+        font-size: 28px;
+    }
+
+    .summary-card__btn {
+        text-align: center;
+        padding: 14px 16px;
+    }
+
+    /* Форма и корзина по центру */
+    .order__header {
+        padding: 20px 16px;
+    }
+
+    .order-form {
+        padding: 20px 14px;
+    }
+
+    .order-cart {
+        padding: 16px 14px;
+    }
+
+    .summary-card__list,
+    .order-cart__list {
+        flex-direction: column;
+        flex-wrap: nowrap;
+        gap: 12px;
+    }
+
+    .order-cart__header,
+    .order-cart__footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 8px;
+    }
+
+    .order-cart__item,
+    .summary-card__item {
+        flex: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 2px;
+        font-size: 14px;
+    }
+
+    .form-field__label {
+        text-align: center;
+    }
+
+    /* Футер на смартфонах: возвращаем аккуратный столбик по центру */
+    .footer .container {
+        display: block;
+    }
+
+    .footer__top {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 24px;
+    }
+
+    .footer__brand {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer__tagline {
+        text-align: center;
+    }
+
+    .footer__contacts {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer__phone {
+        font-size: 20px;
+    }
+
+    .footer__schedule {
+        display: block;
+    }
+
+    .footer__bottom {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 8px;
+    }
+
+    .footer__copyright {
+        text-align: center;
+    }
+
+    .footer__to-top {
+        border-top: none;
+        padding-top: 0;
+    }
+
+    .calc-range__scale {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        font-size: 12px;
+    }
+
+    .calc-range__scale span:nth-child(1) {
+        text-align: left;
+    }
+
+    .calc-range__scale span:nth-child(2) {
+        text-align: center;
+    }
+
+    .calc-range__scale span:nth-child(3) {
+        text-align: right;
+    }
+
+    .header__nav {
+        padding: 24px 20px 32px;
+    }
+
+    .nav__list {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav__link {
+        display: block;
+        width: 100%;
+        font-size: 18px;
+        padding: 6px 0;
+    }
+}
