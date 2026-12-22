@@ -1,9 +1,18 @@
-<svg xmlns="http://w3.org" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#4A1C17"/>
-  <g fill="none" stroke="#FF6B00" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M12 22h26v18H12z"/>
-    <path d="M38 28h10l6 6v6H38z"/>
-    <circle cx="20" cy="43" r="4" fill="#4A1C17"/>
-    <circle cx="46" cy="43" r="4" fill="#4A1C17"/>
-  </g>
-</svg>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Uploaded to: SVG Repo, www.svgrepo.com, Transformed by: SVG Repo Mixer Tools -->
+<svg xmlns="http://www.w3.org/2000/svg" class="icon" style="vertical-align: middle; fill: currentcolor; overflow: hidden; width: 50px; height: 50px; color: rgb(255, 107, 0);" version="1.1" viewBox="0 0 1024 1024" width="50px" height="50px" fill="#FF6B00" stroke="#FF6B00">
+<g id="SVGRepo_bgCarrier" stroke-width="0"/>
+<g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" stroke="#CCCCCC" stroke-width="2.048"/>
+<g id="SVGRepo_iconCarrier">
+<path d="M204.8 870.4a320 51.2 0 1 0 640 0 320 51.2 0 1 0-640 0z" fill="#FF6B00" fill-opacity=".2"/>
+<path d="M217.6 358.4h345.6a64 64 0 0 1 64 64v217.6a64 64 0 0 1-64 64H217.6a64 64 0 0 1-64-64V422.4a64 64 0 0 1 64-64z" fill="#FF6B00"/>
+<path d="M217.6 403.2h140.8a25.6 25.6 0 0 1 25.6 25.6 25.6 25.6 0 0 1-25.6 25.6H217.6a25.6 25.6 0 0 1-25.6-25.6 25.6 25.6 0 0 1 25.6-25.6z" fill="#FF6B00" fill-opacity=".3"/>
+<path d="M153.6 550.4h473.6v64H153.6z" fill="#F2B26D"/>
+<path d="M684.8 448h115.2a57.6 57.6 0 0 1 57.6 57.6v140.8a57.6 57.6 0 0 1-57.6 57.6h-115.2a57.6 57.6 0 0 1-57.6-57.6V505.6a57.6 57.6 0 0 1 57.6-57.6z" fill="#FF6B00"/>
+<path d="M665.6 499.2h89.6c10.6048 0 19.6544 3.7504 27.1552 11.2448C789.8496 517.9456 793.6 526.9952 793.6 537.6v64h-128V499.2z" fill="#F2FAF6" fill-opacity=".9"/>
+<path d="M236.8 729.6a70.4 70.4 0 1 0 140.8 0 70.4 70.4 0 1 0-140.8 0z" fill="#FF6B00"/>
+<path d="M278.4 729.6a28.8 28.8 0 1 0 57.6 0 28.8 28.8 0 1 0-57.6 0z" fill="#FF6B00" fill-opacity=".8"/>
+<path d="M659.2 729.6a70.4 70.4 0 1 0 140.8 0 70.4 70.4 0 1 0-140.8 0z" fill="#FF6B00"/>
+<path d="M700.8 729.6a28.8 28.8 0 1 0 57.6 0 28.8 28.8 0 1 0-57.6 0z" fill="#FF6B00" fill-opacity=".8"/>
+</g>
+</svg>
